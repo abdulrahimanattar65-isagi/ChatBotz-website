@@ -2,8 +2,8 @@
 const stars = Array.from({ length: 85 }, (_, index) => ({
   x: ((index * 137.508) % 1000),
   y: ((index * index * 29.31 + 53) % 800),
-  radius: index % 9 === 0 ? 1.2 : 0.6,
-  opacity: 0.15 + (index % 5) * 0.09,
+  radius: index % 9 === 0 ? 1.8 : 1,
+  opacity: 0.35 + (index % 5) * 0.1,
 }))
 
 export default function StaticBackdrop() {

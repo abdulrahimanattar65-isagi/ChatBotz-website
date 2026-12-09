@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import SEO from '../components/SEO'
 import { Section, PageHeader } from '../components/Section'
-import { CONTACT_EMAIL } from '../config'
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_HREF } from '../config'
 
 const field = 'w-full rounded-xl border border-ink/10 bg-ink/5 px-4 py-3 text-ink placeholder-neutral-500 focus:border-neutral-400 focus:outline-none'
 
@@ -24,7 +24,10 @@ export default function Contact() {
           <label className="block text-sm font-medium text-ink">Email<input required type="email" className={`${field} mt-1.5`} value={f.email} onChange={on('email')} autoComplete="email" /></label>
           <label className="block text-sm font-medium text-ink">Message<textarea required rows="5" className={`${field} mt-1.5`} value={f.message} onChange={on('message')} /></label>
           <button type="submit" className="w-full rounded-full button-primary py-3 font-semibold">Send message</button>
-          <p className="text-center text-xs text-neutral-500">This opens your email app. You can also write to {CONTACT_EMAIL}.</p>
+          <div className="space-y-2 text-center text-xs text-neutral-500">
+            <p>This opens your email app. You can also write to <a href={`mailto:${CONTACT_EMAIL}`} className="text-neutral-100 hover:underline">{CONTACT_EMAIL}</a>.</p>
+            <p>Call us at <a href={CONTACT_PHONE_HREF} className="text-neutral-100 hover:underline">{CONTACT_PHONE}</a>.</p>
+          </div>
         </form>
       </Section>
     </>

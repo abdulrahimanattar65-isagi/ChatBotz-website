@@ -7,8 +7,8 @@ import { solutions } from '../data/content'
 export default function Solutions() {
   return (
     <>
-      <SEO title="Solutions" description="See how businesses like stores, restaurants, hotels, clinics, real estate and schools can use ChatBotz." path="/solutions" />
-      <PageHeader title="Solutions" text="See how businesses like stores, restaurants, hotels, clinics, real estate and schools can use ChatBotz." />
+      <SEO title="Solutions" description="Discover how retail stores, restaurants, hotels, clinics, real estate agencies and educational institutions can automate customer conversations with ChatBotz." path="/solutions" />
+      <PageHeader title="Solutions" text="Discover how retail stores, restaurants, hotels, clinics, real estate agencies and educational institutions can automate customer conversations with ChatBotz." />
       <Section><FeatureGrid items={solutions} cols="lg:grid-cols-3" /></Section>
       <CTA />
     </>

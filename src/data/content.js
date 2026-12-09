@@ -1,4 +1,4 @@
-import { Bot, MessageCircle, Share2, Inbox, Workflow, Users, Megaphone, BarChart3, Shirt, Utensils, Hotel, Stethoscope, Building2, GraduationCap, Store, Sparkles } from 'lucide-react'
+import { Bot, MessageCircle, Share2, Inbox, Workflow, Users, Megaphone, BarChart3, Shirt, Utensils, Hotel, Stethoscope, Building2, GraduationCap, Store, Headset } from 'lucide-react'
 
 export const services = [
   { icon: Bot, title: 'AI Chatbots', text: 'Build chatbots that answer common questions, guide customers and hand over to your team when a person is needed.' },
@@ -34,10 +34,10 @@ export const features = [
   { icon: Inbox, title: 'Shared team inbox', text: 'One place for every customer conversation.' },
   { icon: MessageCircle, title: 'WhatsApp, Instagram & Facebook', socials: ['whatsapp', 'instagram', 'facebook'], text: 'Automate the messaging channels your customers use.' },
   { icon: Workflow, title: 'Automation workflows', text: 'Rules that handle routing, tagging and follow-ups.' },
-  { icon: Users, title: 'Lead capture & tracking', text: 'Keep every lead and its conversation together.' },
+  { icon: Users, title: 'Lead capture & tracking', text: 'Keep every lead and their conversation together.' },
   { icon: Megaphone, title: 'Campaigns', text: 'Plan and send messages to your contacts.' },
   { icon: BarChart3, title: 'Analytics & reporting', text: 'See how conversations and campaigns perform.' },
-  { icon: Sparkles, title: 'Human handover', text: 'Step in whenever a customer needs a real person.' },
+  { icon: Headset, title: 'Human handover', text: 'Step in whenever a customer needs a real person.' },
 ]
 
 // NOTE: Edit prices and plan contents here to match your real plans.
