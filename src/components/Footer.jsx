@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Logo from './Logo'
-import { LOGIN_URL, SIGNUP_URL, CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_HREF } from '../config'
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_HREF } from '../config'
 
 const cols = [
   ['Our Offerings', [['Platform', '/platform'], ['Services', '/services'], ['Features', '/features'], ['Pricing', '/pricing']]],
@@ -29,7 +29,7 @@ export default function Footer() {
       </div>
       <div className="container-x flex flex-col items-center justify-between gap-4 border-t border-ink/10 py-6 text-center text-sm leading-relaxed text-neutral-500 sm:flex-row sm:text-left">
         <p>© {new Date().getFullYear()} ChatBotz. All rights reserved.</p>
-        <div className="flex gap-5"><a href={LOGIN_URL} className="hover:text-ink">Login</a><a href={SIGNUP_URL} className="hover:text-ink">Get started</a></div>
+        <a href="https://spitel.com" className="hover:text-ink hover:underline">Spitel Pvt. Ltd.</a>
       </div>
     </footer>
   )
